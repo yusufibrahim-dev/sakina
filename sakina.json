@@ -1,0 +1,28 @@
+{
+  "name": "سَكِينَة — أذكار ومصحف ومسبحة",
+  "short_name": "سَكِينَة",
+  "description": "أذكار اليوم، المصحف الشريف، ومسبحة التسبيح في مكان واحد. بدون حساب، وبدون إعلانات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/apps",
+  "scope": "/",
+  "id": "/apps",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f2ea",
+  "theme_color": "#2e6f62",
+  "icons": [
+    {
+      "src": "/brand-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
